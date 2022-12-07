@@ -42,7 +42,7 @@ página será retornado o Erro HTTP 404 (página não encontrada).
 ▶ Por fim, a conexão com servidor é finalizada e a resposta é exibida no
 navegador para o usuário que realizou a requisição.
 
-![HTTP](imagens/http.png)
+![image](https://user-images.githubusercontent.com/68402547/206198274-8d4c4360-d97e-4d19-ac48-38b98af18e42.png)
 
 ## Códigos de resposta HTTP
 
@@ -113,23 +113,23 @@ Realizar requisições HTTP nos seguintes endereços
 
 #### Exemplo de requisição post com status code 201 indicando que houve criação de item com sucesso
 
-![POST](imagens/req_post.jpeg)
+![image](https://user-images.githubusercontent.com/68402547/206198424-ed6dab3a-0af4-48dc-b47b-6b4ceb49fb54.png)
 
 #### Exemplo de requisição get com status code 200 indicando sucesso ao buscar itens
 
-![GET](imagens/req_get.jpeg)
+![image](https://user-images.githubusercontent.com/68402547/206198482-3d7c00d8-f9bc-4389-8cc7-c5f5425db91c.png)
 
 #### Exemplo de requisição get com parâmetro id indicado na url. status code 200 indicando sucesso
 
-![GET_ID](imagens/req_get_id.jpeg)
+![image](https://user-images.githubusercontent.com/68402547/206198528-74a10b39-84c0-49df-9ae6-58b7c995b09c.png)
 
 #### Exemplo de requisição delete com parâmetro id indicado na url
 
-![DELETE](imagens/req_delete.jpeg)
+![image](https://user-images.githubusercontent.com/68402547/206198603-c615f8d8-b94a-4bc0-b7f0-440480e1f1c8.png)
 
 #### Exemplo de requisição patch com parametro id indicado na url
 
-![PATCH](imagens/req_patch.jpeg)
+![image](https://user-images.githubusercontent.com/68402547/206198651-1bf12ea3-8b83-4dc5-8be5-97d442453bcd.png)
 
 
 # Referência
