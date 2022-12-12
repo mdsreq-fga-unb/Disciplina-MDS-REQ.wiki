@@ -5,7 +5,7 @@ O material a seguir foi organizado visando estruturar uma possibilidade de passo
 Você pode criar workflows personalizados de integração contínua (CI) diretamente em seu repositório GitHub com o GitHub Actions.
 https://docs.github.com/pt/actions/automating-builds-and-tests/about-continuous-integration
 
-## Passo 1 –Entendendo o GitHub Actions
+## Passo 1 – Entendendo o GitHub Actions
 Aprenda os fundamentos do GitHub Actions, incluindo os principais conceitos e a terminologia essencial: CI, Workflows, Eventos, Jobs, Actions, Runners
 https://docs.github.com/pt/actions/learn-github-actions/understanding-github-actions?learn=getting_started&learnProduct=actions
 
