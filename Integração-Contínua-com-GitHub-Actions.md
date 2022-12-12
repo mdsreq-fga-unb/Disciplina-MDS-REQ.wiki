@@ -32,7 +32,7 @@ Você pode configurar workflows no GitHub Actions para produzir pacotes e fazer 
 
 https://docs.github.com/pt/actions/publishing-packages/about-packaging-with-github-actions
 
-## Exemplos:
+## Exemplos
 Exemplos de fluxos de trabalho que demostram as características de CI/CD do GitHub Actions.
 
 https://docs.github.com/pt/actions/examples/using-scripts-to-test-your-code-on-a-runner
