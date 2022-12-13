@@ -160,7 +160,7 @@ O objetivo dos exercícios foi demonstrar como era simples começar a construir 
   
 - [Slides da apresentação](https://github.com/mdsreq-fga-unb/2022.1-Meio-a-Meio/blob/main/docs/unidade-02_MDS/material/apresentação.pdf)
 - [Código de exemplo do Coding Dojo](https://github.com/mdsreq-fga-unb/2022.1-Meio-a-Meio/blob/main/docs/unidade-02_MDS/Example/Exemple.test.js)
-- [Código do desafios do Coding Dojo](https://github.com/mdsreq-fga-unb/2022.1-Meio-a-Meio/blob/main/docs/unidade-02_MDS/dojo/src/desafios.js)
+- [Código dos desafios do Coding Dojo](https://github.com/mdsreq-fga-unb/2022.1-Meio-a-Meio/blob/main/docs/unidade-02_MDS/dojo/src/desafios.js)
 
 <h2>Referências bibliográficas</h2>
 
