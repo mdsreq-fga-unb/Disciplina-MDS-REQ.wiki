@@ -41,11 +41,15 @@ https://docs.github.com/pt/actions/examples/using-the-github-cli-on-a-runner
 
 https://docs.github.com/pt/actions/examples/using-concurrency-expressions-and-a-test-matrix
 
-## **Material Completo**
+## **Material Completar**
+
+### Guias do GitHub Actions
 Além dos passos e links apresentados, aqui, você encontra todos os guias do GitHub Actions acessando o link, a seguir, ou acessando diretamente o menu do GitHub Docs, na opção **Guides for GitHub Actions**
 
 https://docs.github.com/en/actions/guides
 
 ![image](https://user-images.githubusercontent.com/68402547/207129378-9d256071-ebda-41e1-bc41-a532b8a0c3d1.png)
 
+### GitHub Actions vs GitLab CI
 
+https://instruct.com.br/publicacoes/github-actions-vs-gitlab-ci/
