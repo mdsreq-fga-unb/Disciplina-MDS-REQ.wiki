@@ -6,31 +6,31 @@
 
 ## Testes Unitários
 
-<h3 align="center">Definição</h3>
+### **Definição**
 
   - O teste unitário consiste em verificar o comportamento das menores unidades em uma aplicação.
   - Funcionalmente, pode ser um conjunto de classes intimamente relacionadas. Como um "Cervo" e suas classes de suporte "Cabeça", "Rabo" e "Movimento".
 
-<h3 align="center">Funcionamento</h3>
+### **Funcionamento**
 
   - Os teste unitários precisam funcionar isoladamente
   - Todo o conjunto de teste unitários de uma aplicação precisa funcionar em minutos, de preferência em segundos.
   - Se um código de teste fizer E/S(Entrada, Saída) ou acessar qualquer coisa fora do processo, não é um teste unitário, e sim um teste de integração.
 
-<h3 align="center">Benefícios</h3>
+### **Benefícios**
 
   - Economia de tempo.
   - Facilidade de detecção de bugs e erros.
   - Feedback instantâneo da implementação
 
-## Jest
+## **Jest**
 Jest é um delicioso JavaScript Testing Framework com foco na simplicidade.
 
-<h3 align="center">Instalação</h3>
+### **Instalação**
 <h4>Pré-requisitos</h4>
   - NodeJs
   
-<h4>Comandos</h4>
+## **Comandos**
 
 Escolha o seu gerenciador de pacotes: NPM | YARN
 
@@ -54,11 +54,9 @@ npm install --save-dev jest
 npm run test
 ```
 
-
-<h2>Matchers</h2>
+  <h3 align="center">Matchers</h3>
 
   - São comparativos para se testar valores diferentes;
-
 
   - Sempre se deve usar o "matcher" que corresponde mais precisamente para o que você deseja que seu código faça;
   
@@ -129,7 +127,7 @@ npm run test
     
   <h3 align="center">Async/Await</h3>
   
-    - São alternativas práticas e simples da lógica das Promises nos testes. Sendo que, com elas, basta declarar “async” na frente da função passada para teste e await quando a execução da função for esperada.
+    - São alternativas práticas e simples da lógica das Promises nos testes. Sendo que, com elas, basta declarar “async” na frente da função passada  para teste e await quando a execução da função for esperada.
     
       - obs: podem ser combinados com os resolves e rejects.
     
@@ -137,7 +135,7 @@ npm run test
   
     - Também conhecida como função de retorno, é uma função ou URL que é executada quando algum evento acontece ou depois que algum código chega ao estado desejado. Já relacionado ao Jest, é usada quando não se opta por uma Promise numa função assíncrona (usar exemplo de fetchData como na descrição - no lugar de retornar uma Promise, como then, usar callback()).
     
-      - O problema das callbacks: se apenas chamá-la dentro do teste, ele vai finalizar assim que fetchData for completa. Pra corrigir isso, use a callback“done”, porque ai o Jest vai ficar esperando ela aparecer antes de terminar o teste - se o done não for chamado, o teste irá falhar com timeout.
+      - O problema das callbacks: se apenas chamá-la dentro do teste, ele vai finalizar assim que fetchData for completa. Pra corrigir isso, use a  callback“done”, porque ai o Jest vai ficar esperando ela aparecer antes de terminar o teste - se o done não for chamado, o teste irá falhar com timeout.
 
 
 <h2>Mocks</h2>
